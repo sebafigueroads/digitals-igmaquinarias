@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IG Maquinarias · Arriendo y venta de grúas horquilla — cotiza hoy</title>
+<meta name="description" content="Grúas horquilla, plataformas de elevación, repuestos e implementos. Distribuidor autorizado HELI en Chile. Arriendo y venta con servicio técnico experto. Despacho a todo Chile.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800;900&family=Archivo+Expanded:wght@700;800;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --naranja:#FF9518; --naranja-hi:#FFB04A; --azul:#1476C8; --azul-hi:#5BB2ED; --heli:#CE1025;
+  --neg:#0A0D12; --neg2:#111721; --linea:rgba(255,149,24,.16); --linea2:rgba(91,178,237,.16);
+  --tx:#E6ECF2; --tx2:#8A98A8; --blanco:#fff;
+  --fd:'Archivo',sans-serif; --fx:'Archivo Expanded','Archivo',sans-serif; --fm:'JetBrains Mono',monospace;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--fd);background:var(--neg);color:var(--tx);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.ctn{max-width:1200px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--fx);line-height:.98;letter-spacing:-.02em;color:var(--blanco);text-transform:uppercase}
+.mono{font-family:var(--fm)}
+a{color:inherit;text-decoration:none}
+body::before{content:"";position:fixed;inset:0;z-index:0;opacity:.5;pointer-events:none;
+  background-image:linear-gradient(var(--linea2) 1px,transparent 1px),linear-gradient(90deg,var(--linea2) 1px,transparent 1px);
+  background-size:56px 56px;mask-image:radial-gradient(circle at 50% 20%,#000 0%,transparent 75%)}
+main{position:relative;z-index:1}
+
+.bar{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);background:rgba(10,13,18,.75);border-bottom:1px solid var(--linea)}
+.bar .ctn{display:flex;align-items:center;gap:16px;height:72px}
+.bar img{height:44px}
+.bar nav{margin-left:auto;display:flex;gap:24px}
+.bar nav a{font-size:.86rem;font-weight:600;color:var(--tx2)}
+.bar nav a:hover{color:var(--blanco)}
+.bar .cta{background:var(--naranja);color:#0A0D12;font-weight:800;font-size:.82rem;padding:11px 20px;border-radius:8px;letter-spacing:.02em}
+.bar .cta:hover{background:var(--naranja-hi)}
+@media(max-width:820px){.bar nav{display:none}}
+
+.hero{padding:72px 0 56px;position:relative;overflow:hidden}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.hero .veil{position:absolute;inset:0;z-index:1;background:linear-gradient(100deg,rgba(10,13,18,.95) 0%,rgba(10,13,18,.85) 45%,rgba(10,13,18,.45) 100%)}
+.hero .ctn{position:relative;z-index:2}
+@media (prefers-reduced-motion: reduce){.hero video{display:none}}
+.tag{display:inline-flex;align-items:center;gap:9px;font-family:var(--fm);font-size:.7rem;letter-spacing:.22em;
+  color:var(--naranja-hi);border:1px solid var(--linea);border-radius:99px;padding:8px 16px;margin-bottom:26px}
+.tag b{color:var(--heli);font-weight:700}
+.tag::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--naranja);box-shadow:0 0 12px var(--naranja);animation:blink 1.8s infinite}
+@keyframes blink{50%{opacity:.3}}
+.hero h1{font-size:clamp(2.7rem,7vw,5.3rem);margin-bottom:22px}
+.hero h1 span{color:var(--naranja)}
+.hero .lede{font-size:clamp(1.05rem,2.2vw,1.3rem);color:var(--tx2);max-width:600px;margin-bottom:34px;line-height:1.55}
+.hero .lede b{color:var(--tx)}
+.acts{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:1rem;padding:16px 30px;border-radius:10px;transition:transform .2s,box-shadow .2s;cursor:pointer;border:0;font-family:var(--fd)}
+.btn-p{background:var(--naranja);color:#0A0D12}
+.btn-p:hover{transform:translateY(-2px);box-shadow:0 16px 40px -12px rgba(255,149,24,.5)}
+.btn-g{background:transparent;color:var(--tx);border:1.5px solid var(--linea2)}
+.btn-g:hover{border-color:var(--azul-hi);color:var(--blanco)}
+.hero-metrics{display:flex;gap:34px;flex-wrap:wrap;margin-top:48px;padding-top:32px;border-top:1px solid var(--linea2)}
+.hm b{font-family:var(--fx);font-size:2rem;color:var(--blanco);display:block;line-height:1}
+.hm b.az{color:var(--azul-hi)}
+.hm span{font-family:var(--fm);font-size:.72rem;color:var(--tx2);letter-spacing:.08em;text-transform:uppercase}
+
+.brands{padding:34px 0;border-top:1px solid var(--linea2);border-bottom:1px solid var(--linea2);background:#0d1119}
+.brands p{font-family:var(--fm);font-size:.7rem;letter-spacing:.2em;color:var(--tx2);text-transform:uppercase;text-align:center;margin-bottom:16px}
+.brands .row{display:flex;gap:16px 40px;flex-wrap:wrap;align-items:center;justify-content:center}
+.brands .row span{font-family:var(--fx);font-size:1.2rem;color:var(--tx);opacity:.7;letter-spacing:.02em}
+.brands .heli{color:var(--heli);opacity:1;font-size:1.5rem}
+
+.quote{padding:80px 0}
+.quote-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:start}
+@media(max-width:900px){.quote-grid{grid-template-columns:1fr}}
+.sec-k{font-family:var(--fm);font-size:.72rem;letter-spacing:.2em;color:var(--naranja-hi);text-transform:uppercase;margin-bottom:12px;display:block}
+.quote h2{font-size:clamp(2rem,4.2vw,3rem);margin-bottom:14px}
+.quote .sub{color:var(--tx2);margin-bottom:28px;max-width:440px}
+.qcard{background:linear-gradient(180deg,var(--neg2),#0d1119);border:1px solid var(--linea);border-radius:20px;padding:28px}
+.field{margin-bottom:20px}
+.field label{font-family:var(--fm);font-size:.72rem;letter-spacing:.12em;color:var(--tx2);text-transform:uppercase;display:block;margin-bottom:9px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{padding:10px 15px;border-radius:9px;border:1.5px solid var(--linea2);background:transparent;color:var(--tx);font-size:.85rem;font-weight:600;cursor:pointer;transition:.2s;font-family:var(--fd)}
+.chip:hover{border-color:var(--naranja-hi)}
+.chip.on{background:var(--naranja);border-color:var(--naranja);color:#0A0D12}
+.est{margin-top:8px;padding:18px 20px;border-radius:14px;background:rgba(20,118,200,.1);border:1px solid rgba(91,178,237,.3)}
+.est .l{font-family:var(--fm);font-size:.7rem;letter-spacing:.12em;color:var(--tx2);text-transform:uppercase}
+.est .v{font-family:var(--fx);font-size:1.9rem;color:var(--blanco);line-height:1.1;margin:2px 0}
+.est small{color:var(--tx2);font-size:.8rem}
+.field input{width:100%;background:#0a0e15;border:1.5px solid var(--linea2);border-radius:9px;padding:13px 15px;color:var(--tx);font-size:.95rem;font-family:var(--fd)}
+.field input:focus{outline:none;border-color:var(--naranja-hi)}
+.qbtn{width:100%;margin-top:18px;background:var(--naranja);color:#0A0D12;font-weight:800;font-size:1rem;padding:16px;border-radius:11px;border:0;cursor:pointer;font-family:var(--fd)}
+.qbtn:hover{background:var(--naranja-hi)}
+.qnote{text-align:center;font-family:var(--fm);font-size:.72rem;color:var(--tx2);margin-top:12px}
+
+.why{padding:70px 0;border-top:1px solid var(--linea2)}
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:34px}
+@media(max-width:900px){.why-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.why-grid{grid-template-columns:1fr}}
+.wc{border:1px solid var(--linea2);border-radius:16px;padding:24px;background:var(--neg2)}
+.wc .n{font-family:var(--fm);font-size:.72rem;color:var(--naranja-hi);letter-spacing:.12em}
+.wc h3{font-size:1.05rem;margin:12px 0 8px;text-transform:none;font-family:var(--fx);letter-spacing:-.01em}
+.wc p{font-size:.9rem;color:var(--tx2);line-height:1.55}
+
+.cat{padding:70px 0;border-top:1px solid var(--linea2)}
+.cat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:30px}
+@media(max-width:900px){.cat-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.cat-grid{grid-template-columns:1fr}}
+.cc{border:1px solid var(--linea2);border-radius:14px;padding:26px 22px;background:var(--neg2);transition:.2s;position:relative;overflow:hidden}
+.cc:hover{border-color:var(--naranja);transform:translateY(-3px)}
+.cc img.ph{width:calc(100% + 44px);margin:-26px -22px 14px;aspect-ratio:16/9;object-fit:cover;display:block}
+.cc .ic{font-size:1.8rem;margin-bottom:14px}
+.cc h4{font-size:1.05rem;text-transform:none;font-family:var(--fx);color:var(--blanco);margin-bottom:6px}
+.cc p{font-size:.86rem;color:var(--tx2)}
+.cc .k{position:absolute;top:14px;right:16px;font-family:var(--fm);font-size:.66rem;color:var(--azul-hi);opacity:.6}
+
+.close{padding:80px 0;text-align:center;border-top:1px solid var(--linea2)}
+.close h2{font-size:clamp(2rem,5vw,3.4rem);margin-bottom:18px}
+.close p{color:var(--tx2);max-width:520px;margin:0 auto 30px}
+footer{padding:40px 0;border-top:1px solid var(--linea2);color:var(--tx2);font-family:var(--fm);font-size:.74rem}
+footer .ctn{display:flex;gap:20px;justify-content:space-between;flex-wrap:wrap}
+footer b{color:var(--tx);display:block;margin-bottom:6px;font-family:var(--fd)}
+
+.wa{position:fixed;right:20px;bottom:20px;z-index:60;background:#25D366;color:#fff;font-weight:800;padding:14px 22px;border-radius:99px;box-shadow:0 12px 30px -8px rgba(37,211,102,.6);display:flex;gap:10px;align-items:center}
+.wa:hover{transform:translateY(-2px)}
+</style>
+</head>
+<body>
+<div class="bar"><div class="ctn">
+  <img src="img/logo-igmaq.png" alt="IG Maquinarias">
+  <nav><a href="#equipos">Equipos</a><a href="#cotizar">Arriendo</a><a href="#porque">Por qué IGMAQ</a></nav>
+  <a class="cta" href="#cotizar">Cotizar equipo</a>
+</div></div>
+
+<main>
+<section class="hero">
+  <video src="video/hero-igmaq.mp4" poster="video/hero-igmaq.jpg" autoplay muted loop playsinline></video>
+  <div class="veil"></div>
+  <div class="ctn">
+  <span class="tag">DISTRIBUIDOR AUTORIZADO <b>HELI</b> EN CHILE · DESPACHO NACIONAL</span>
+  <h1>Mueve tu operación con la <span>máquina correcta.</span></h1>
+  <p class="lede">Grúas horquilla, plataformas de elevación, repuestos e implementos — en <b>arriendo o venta</b>, con stock propio y servicio técnico experto. Te cotizamos el equipo justo para tu faena <b>hoy mismo</b>.</p>
+  <div class="acts">
+    <a class="btn btn-p" href="#cotizar">Cotizar arriendo o venta →</a>
+    <a class="btn btn-g" href="#equipos">Ver equipos</a>
+  </div>
+  <div class="hero-metrics">
+    <div class="hm"><b>HELI</b><span>distribuidor autorizado</span></div>
+    <div class="hm"><b class="az">Todo Chile</b><span>despacho y soporte</span></div>
+    <div class="hm"><b>Stock</b><span>repuestos propios multimarca</span></div>
+    <div class="hm"><b class="az">&lt; 24 h</b><span>cotización de equipos</span></div>
+  </div>
+</div></section>
+
+<section class="brands"><div class="ctn">
+  <p>Respaldo de marca y cobertura</p>
+  <div class="row">
+    <span class="heli">HELI</span><span>GRÚAS HORQUILLA</span><span>PLATAFORMAS</span><span>MULTIMARCA</span><span>SERVICIO TÉCNICO</span><span>DESPACHO NACIONAL</span>
+  </div>
+</div></section>
+
+<section class="quote" id="cotizar"><div class="ctn"><div class="quote-grid">
+  <div>
+    <span class="sec-k">// Cotizador de equipos</span>
+    <h2>Dinos tu faena.<br>Te cotizamos hoy.</h2>
+    <p class="sub">Elige equipo, modalidad y plazo. Un ejecutivo te manda la cotización formal —arriendo o venta— el mismo día hábil.</p>
+    <div class="why-grid" style="grid-template-columns:1fr 1fr;margin-top:20px">
+      <div class="wc"><div class="n">// 01</div><h3>Arriendo o venta</h3><p>El mismo equipo, la modalidad que te convenga. Arriendo a largo plazo disponible.</p></div>
+      <div class="wc"><div class="n">// 02</div><h3>Con respaldo técnico</h3><p>Servicio técnico y repuestos propios: tu equipo no se detiene.</p></div>
+    </div>
+  </div>
+  <div class="qcard">
+    <div class="field"><label>Tipo de equipo</label>
+      <div class="chips" id="tipo">
+        <button class="chip on">Grúa horquilla</button><button class="chip">Plataforma elevación</button>
+        <button class="chip">Reach truck</button><button class="chip">Generador</button>
+      </div>
+    </div>
+    <div class="field"><label>Modalidad</label>
+      <div class="chips" id="modo">
+        <button class="chip on">Arriendo</button><button class="chip">Venta</button><button class="chip">Arriendo largo plazo</button>
+      </div>
+    </div>
+    <div class="field"><label>Sector</label>
+      <div class="chips" id="sector">
+        <button class="chip on">Bodega / logística</button><button class="chip">Construcción</button>
+        <button class="chip">Industria</button><button class="chip">Minería</button><button class="chip">Retail</button>
+      </div>
+    </div>
+    <div class="est"><div class="l">Lo que recibes</div><div class="v" id="qres">Cotización formal en &lt; 24 h</div><small id="qsub">arriendo o venta según tu elección, con servicio técnico incluido</small></div>
+    <div class="field" style="margin-top:18px;margin-bottom:10px"><label>Tu nombre y empresa</label><input id="fnombre" placeholder="Nombre · Empresa"></div>
+    <div class="field" style="margin-bottom:0"><label>WhatsApp o correo</label><input id="fcont" placeholder="+56 9 ... / correo"></div>
+    <button class="qbtn" onclick="enviar()">Recibir mi cotización hoy →</button>
+    <p class="qnote">Respuesta en menos de 24 h hábiles · sin compromiso</p>
+  </div>
+</div></div></section>
+
+<section class="why" id="porque"><div class="ctn">
+  <span class="sec-k">// Por qué IG Maquinarias</span>
+  <h2 style="font-size:clamp(1.8rem,4vw,2.6rem)">El equipo, y quién lo respalda.</h2>
+  <div class="why-grid">
+    <div class="wc"><div class="n">// 01</div><h3>Distribuidor HELI</h3><p>Representante autorizado de HELI en Chile, líder mundial con presencia en 150+ países.</p></div>
+    <div class="wc"><div class="n">// 02</div><h3>Stock de repuestos</h3><p>Repuestos propios multimarca: motor, transmisión, hidráulica, dirección, encendido y GLP.</p></div>
+    <div class="wc"><div class="n">// 03</div><h3>Servicio técnico</h3><p>Equipo técnico experto + maestranza propia. Mantención que evita que tu faena se detenga.</p></div>
+    <div class="wc"><div class="n">// 04</div><h3>Despacho nacional</h3><p>Cobertura a lo largo de todo Chile, con oficinas en Las Condes y taller en Lampa.</p></div>
+  </div>
+</div></section>
+
+<section class="cat" id="equipos"><div class="ctn">
+  <span class="sec-k">// Catálogo</span>
+  <h2 style="font-size:clamp(1.8rem,4vw,2.6rem)">Todo para tu operación.</h2>
+  <div class="cat-grid">
+    <div class="cc"><span class="k">01</span><img class="ph" src="img/gen-hero.jpg" alt="Grúas horquilla"><h4>Grúas horquilla</h4><p>Combustión, eléctricas, reach trucks y tractores de arrastre. Nuevas y semi-nuevas.</p></div>
+    <div class="cc"><span class="k">02</span><img class="ph" src="img/gen-plataforma.jpg" alt="Plataformas de elevación"><h4>Plataformas de elevación</h4><p>Trabajo en altura seguro. Nuevas, en arriendo o venta.</p></div>
+    <div class="cc"><span class="k">03</span><div class="ic">⚙️</div><h4>Repuestos</h4><p>Motor, transmisión, hidráulica, dirección, GLP y baterías de tracción. Stock propio multimarca.</p></div>
+    <div class="cc"><span class="k">04</span><div class="ic">🔧</div><h4>Implementos</h4><p>Desplazadores laterales, rotadores, push-pull, clamps y sujeta-bobinas.</p></div>
+    <div class="cc"><span class="k">05</span><img class="ph" src="img/gen-tecnico.jpg" alt="Servicio técnico"><h4>Servicio técnico</h4><p>Motor, transmisión e hidráulica. Mantención preventiva y correctiva.</p></div>
+    <div class="cc"><span class="k">06</span><div class="ic">🏭</div><h4>Maestranza</h4><p>Cabinas, kits mineros, parabrisas y jaulas de protección a medida.</p></div>
+    <div class="cc"><span class="k">07</span><img class="ph" src="img/gen-generador.jpg" alt="Generadores"><h4>Generadores</h4><p>Líneas industrial y residencial. Disponibles en arriendo.</p></div>
+    <div class="cc"><span class="k">08</span><div class="ic">🚨</div><h4>Seguridad</h4><p>Luces de zona roja, blue spot y limitadores de velocidad.</p></div>
+  </div>
+</div></section>
+
+<section class="close"><div class="ctn">
+  <span class="sec-k" style="display:block;text-align:center">// Último paso</span>
+  <h2>Tu faena, con el equipo correcto.</h2>
+  <p>Cuéntanos qué necesitas mover, elevar o mantener. Te respondemos hoy con arriendo o venta, stock y plazo.</p>
+  <a class="btn btn-p" href="#cotizar">Cotizar ahora →</a>
+</div></section>
+
+<footer><div class="ctn">
+  <div><b>IG MAQUINARIAS</b>Arriendo y venta de maquinaria industrial · Distribuidor HELI</div>
+  <div><b>Contacto</b>+56 9 4004 9832 · +56 2 2298 9268<br>contacto@igmaquinarias.cl · ventas@igmaquinarias.cl</div>
+  <div><b>Ubicación</b>Oficinas: Av. Las Condes 10.465, Las Condes<br>Taller: Camino El Otoño 1034, Lampa · @igmaquinarias_ltda</div>
+</div></footer>
+</main>
+
+<a class="wa" href="https://wa.me/56940049832?text=Hola,%20quiero%20cotizar%20un%20equipo%20con%20IG%20Maquinarias" target="_blank">💬 Cotizar por WhatsApp</a>
+
+<script>
+function pick(id){ document.querySelectorAll('#'+id+' .chip').forEach(function(b){ b.onclick=function(){document.querySelectorAll('#'+id+' .chip').forEach(x=>x.classList.remove('on'));b.classList.add('on');};});}
+['tipo','modo','sector'].forEach(pick);
+function enviar(){
+  var g=s=>document.querySelector('#'+s+' .chip.on').textContent;
+  var n=document.getElementById('fnombre').value||'', c=document.getElementById('fcont').value||'';
+  var msg='Hola IG Maquinarias, quiero cotizar:%0A- Equipo: '+g('tipo')+'%0A- Modalidad: '+g('modo')+'%0A- Sector: '+g('sector')+'%0A- Contacto: '+n+' ('+c+')';
+  if(window.fbq) fbq('track','Lead',{content_name:'cotizacion_equipo'});
+  window.open('https://wa.me/56940049832?text='+msg,'_blank');
+}
+</script>
+</body>
+</html>
